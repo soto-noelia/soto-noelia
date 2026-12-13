@@ -1,12 +1,12 @@
 # Noelia Soto
 
-**Analista de Datos · Automatización · QA** — Córdoba, Argentina
+**Data Scientist · Data Analyst** — Córdoba, Argentina
 
 Convierto datos desordenados en información clara y procesos automáticos. Vengo del mundo contable, así que el detalle y la prolijidad de los datos son mi punto de partida.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-soto--noelia.github.io-0B6B73?style=flat-square)](https://soto-noelia.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-noeliasoto-0B6B73?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noeliasoto/)
-[![CV](https://img.shields.io/badge/CV-PDF-13212B?style=flat-square)](https://soto-noelia.github.io/CV-Noelia-Soto.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-soto--noelia.github.io-2F5249?style=flat-square)](https://soto-noelia.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-noeliasoto-2F5249?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noeliasoto/)
+[![CV](https://img.shields.io/badge/CV-PDF-1E2A27?style=flat-square)](https://soto-noelia.github.io/CV-Noelia-Soto.pdf)
 
 ---
 
